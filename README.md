@@ -1,6 +1,6 @@
 # 🏢 Data Warehouse and Advanced SQL Analytics  
 **Consulting and Analytics Club, IIT Guwahati**  
-📅 2026 | 👤 Jagu Mohan Sri  
+📅 2026 | 👤 Teja parsi 
 
 ---
 
